@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Xmy International S.A.S - Exportación Agrícola</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Configuring Tailwind theme based on the logo colors -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#001A5B', // Dark Blue from logo
+                        secondary: '#0083FF', // Light Blue from logo
+                        accent: '#e6f0ff', // Very light blue for backgrounds
+                        dark: '#1a202c',
+                        light: '#f7fafc',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Smooth scrolling for anchor links */
+        html { scroll-behavior: smooth; }
+        
+        /* Custom styles for hero image overlay to ensure text readability */
+        .hero-overlay {
+            background: linear-gradient(rgba(0, 32, 96, 0.7), rgba(0, 132, 255, 0.5));
+        }
+    </style>
+</head>
+<body class="font-sans text-gray-800 bg-light flex flex-col min-h-screen">
+
+    <!-- Navigation Bar -->
+    <nav class="bg-white shadow-md fixed w-full z-50 top-0">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="#inicio" class="flex items-center">
+                        <img src="ChatGPT Image 16 ago 2026, 07_14_05 p.m._2.png" alt="Xmy International S.A.S Logo" class="h-16 w-auto object-contain">
+                    </a>
+                </div>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#inicio" class="text-primary hover:text-secondary font-semibold transition duration-300">Inicio</a>
+                    <a href="#nosotros" class="text-primary hover:text-secondary font-semibold transition duration-300">Sobre Nosotros</a>
+                    <a href="#servicios" class="text-primary hover:text-secondary font-semibold transition duration-300">Servicios y Productos</a>
+                    <a href="#contacto" class="bg-primary text-white px-5 py-2 rounded-full hover:bg-secondary transition duration-300 shadow-sm font-semibold">Contáctanos</a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-button" class="text-primary hover:text-secondary focus:outline-none p-2">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Panel (Hidden by default) -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-200 shadow-lg">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#inicio" class="block px-3 py-2 rounded-md text-base font-medium text-primary hover:text-secondary hover:bg-gray-50">Inicio</a>
+                <a href="#nosotros" class="block px-3 py-2 rounded-md text-base font-medium text-primary hover:text-secondary hover:bg-gray-50">Sobre Nosotros</a>
+                <a href="#servicios" class="block px-3 py-2 rounded-md text-base font-medium text-primary hover:text-secondary hover:bg-gray-50">Servicios y Productos</a>
+                <a href="#contacto" class="block px-3 py-2 rounded-md text-base font-medium bg-primary text-white hover:bg-secondary mt-2">Contáctanos</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content Area -->
+    <main class="flex-grow pt-20"> <!-- pt-20 offsets the fixed nav -->
+        
+        <!-- 1. Inicio Section (Hero) -->
+        <section id="inicio" class="relative h-[80vh] flex items-center justify-center bg-gray-900 overflow-hidden">
+            <!-- Background Image -->
+            <img src="ChatGPT Image 16 ago 2026, 07_50_43 p.m._2.png" alt="Plantación de banano" class="absolute inset-0 w-full h-full object-cover object-center opacity-80 mix-blend-overlay">
+            <div class="absolute inset-0 hero-overlay"></div>
+            
+            <!-- Hero Content -->
+            <div class="relative z-10 text-center px-4 sm:px-6 lg:px-8 max-w-4xl mx-auto">
+                <h1 class="text-4xl sm:text-5xl md:text-6xl font-bold text-white mb-6 leading-tight">
+                    Exportando la riqueza de nuestra tierra al mundo.
+                </h1>
+                <p class="text-xl sm:text-2xl text-accent mb-10 font-light">
+                    Excelencia, compromiso y sostenibilidad desde el corazón del Magdalena.
+                </p>
+                <div class="flex flex-col sm:flex-row justify-center gap-4">
+                    <a href="#servicios" class="bg-secondary text-white px-8 py-3 rounded-full text-lg font-semibold hover:bg-blue-600 transition duration-300 shadow-lg">Descubre Nuestros Productos</a>
+                    <a href="#contacto" class="bg-transparent border-2 border-white text-white px-8 py-3 rounded-full text-lg font-semibold hover:bg-white hover:text-primary transition duration-300">Contáctanos Hoy</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. Sobre Nosotros Section -->
+        <section id="nosotros" class="py-20 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4">Sobre Nosotros</h2>
+                    <div class="w-24 h-1 bg-secondary mx-auto rounded"></div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                    <!-- Image -->
+                    <div class="rounded-2xl overflow-hidden shadow-2xl relative h-[400px]">
+                        <img src="ChatGPT Image 16 ago 2026, 07_58_05 p.m._2.png" alt="Trabajadores empacando banano" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-primary opacity-10"></div>
+                    </div>
+                    
+                    <!-- Text Content -->
+                    <div class="space-y-6">
+                        <h3 class="text-2xl font-semibold text-gray-900">Nuestra Historia</h3>
+                        <p class="text-gray-600 leading-relaxed">
+                            Xmy International S.A.S nació en el año <strong>2018</strong> de la unión y el esfuerzo de pequeños productores agrícolas de la región del Magdalena. Surgimos con el firme propósito de consolidar la producción local y llevar nuestros productos de alta calidad al mercado internacional, garantizando un comercio justo y el desarrollo de nuestras comunidades.
+                        </p>
+                        
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 mt-8">
+                            <div class="bg-accent p-6 rounded-xl border-l-4 border-primary">
+                                <h4 class="text-xl font-bold text-primary mb-2 flex items-center">
+                                    <i class="fas fa-bullseye mr-2 text-secondary"></i> Misión
+                                </h4>
+                                <p class="text-sm text-gray-700">Exportar productos agrícolas colombianos de la más alta calidad, cumpliendo con los estándares internacionales, promoviendo prácticas sostenibles y generando valor para nuestros clientes, empleados y productores asociados.</p>
+                            </div>
+                            <div class="bg-accent p-6 rounded-xl border-l-4 border-secondary">
+                                <h4 class="text-xl font-bold text-primary mb-2 flex items-center">
+                                    <i class="fas fa-eye mr-2 text-primary"></i> Visión
+                                </h4>
+                                <p class="text-sm text-gray-700">Ser reconocidos para el año 2030 como líderes en la comercialización y exportación agrícola en el Caribe colombiano, destacando por nuestra innovación, responsabilidad social y la excelencia de nuestros productos (banano, plátano, abono y carbón).</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Servicios y Productos Section -->
+        <section id="servicios" class="py-20 bg-gray-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4">Nuestros Servicios y Productos</h2>
+                    <p class="text-gray-600 max-w-2xl mx-auto text-lg">Nos especializamos en la producción y exportación a nivel internacional de productos agrícolas de primera calidad, cuidando cada etapa del proceso para entregar lo mejor.</p>
+                    <div class="w-24 h-1 bg-secondary mx-auto mt-4 rounded"></div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <!-- Product 1: Banano -->
+                    <div class="bg-white rounded-2xl shadow-lg overflow-hidden transform hover:-translate-y-2 transition duration-300 border border-gray-100 flex flex-col">
+                        <div class="h-48 overflow-hidden relative">
+                            <img src="ChatGPT Image 16 ago 2026, 07_49_38 p.m._2.png" alt="Racimos de Banano Verde" class="w-full h-full object-cover">
+                        </div>
+                        <div class="p-6 flex-grow flex flex-col">
+                            <div class="flex items-center justify-center w-12 h-12 bg-accent rounded-full mb-4 text-primary">
+                                <i class="fas fa-leaf text-xl"></i>
+                            </div>
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">Exportación de Banano</h3>
+                            <p class="text-gray-600 text-sm flex-grow">Banano cultivado bajo estrictas normas de calidad, seleccionado y empacado meticulosamente para cumplir con las más altas exigencias del mercado global.</p>
+                        </div>
+                    </div>
+
+                    <!-- Product 2: Plátano -->
+                    <div class="bg-white rounded-2xl shadow-lg overflow-hidden transform hover:-translate-y-2 transition duration-300 border border-gray-100 flex flex-col">
+                        <div class="h-48 bg-gray-200 overflow-hidden relative flex items-center justify-center">
+                             <img src="ChatGPT Image 16 ago 2026, 07_50_43 p.m._2.png" alt="Cultivo de plátano" class="w-full h-full object-cover">
+                        </div>
+                        <div class="p-6 flex-grow flex flex-col">
+                            <div class="flex items-center justify-center w-12 h-12 bg-accent rounded-full mb-4 text-primary">
+                                <i class="fas fa-seedling text-xl"></i>
+                            </div>
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">Exportación de Plátano</h3>
+                            <p class="text-gray-600 text-sm flex-grow">Plátano fresco de exportación, cultivado en tierras excepcionales, garantizando el tamaño ideal, la mejor textura y el sabor característico de nuestra región.</p>
+                        </div>
+                    </div>
+
+                    <!-- Product 3: Abono Orgánico -->
+                    <div class="bg-white rounded-2xl shadow-lg overflow-hidden transform hover:-translate-y-2 transition duration-300 border border-gray-100 flex flex-col">
+                        <div class="h-48 overflow-hidden relative bg-white p-2 flex items-center justify-center">
+                            <img src="ChatGPT Image 16 ago 2026, 07_54_46 p.m..png" alt="Bultos de Abono Orgánico" class="max-h-full max-w-full object-contain">
+                        </div>
+                        <div class="p-6 flex-grow flex flex-col">
+                            <div class="flex items-center justify-center w-12 h-12 bg-accent rounded-full mb-4 text-primary">
+                                <i class="fas fa-recycle text-xl"></i>
+                            </div>
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">Abono Orgánico</h3>
+                            <p class="text-gray-600 text-sm flex-grow">Abono natural de primera categoría, ideal para potenciar el crecimiento de cultivos, promoviendo la sostenibilidad y la salud del suelo a largo plazo.</p>
+                        </div>
+                    </div>
+
+                    <!-- Product 4: Carbón Vegetal -->
+                    <div class="bg-white rounded-2xl shadow-lg overflow-hidden transform hover:-translate-y-2 transition duration-300 border border-gray-100 flex flex-col">
+                        <div class="h-48 overflow-hidden relative bg-gray-900 flex items-center justify-center">
+                             <img src="ChatGPT Image 16 ago 2026, 07_51_58 p.m._2.png" alt="Sacos apilados de carbón" class="w-full h-full object-cover opacity-80">
+                        </div>
+                        <div class="p-6 flex-grow flex flex-col">
+                            <div class="flex items-center justify-center w-12 h-12 bg-accent rounded-full mb-4 text-primary">
+                                <i class="fas fa-fire text-xl"></i>
+                            </div>
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">Carbón Vegetal</h3>
+                            <p class="text-gray-600 text-sm flex-grow">Carbón vegetal producido eficientemente, con alto poder calorífico, listo para exportación y adaptado a las diversas necesidades de la industria internacional.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Contáctanos Section -->
+        <section id="contacto" class="py-20 bg-white relative">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                
+                <div class="bg-primary rounded-3xl overflow-hidden shadow-2xl">
+                    <div class="grid grid-cols-1 lg:grid-cols-2">
+                        
+                        <!-- Contact Info Container -->
+                        <div class="p-10 md:p-16 text-white flex flex-col justify-center">
+                            <h2 class="text-3xl font-bold mb-2">Contáctanos</h2>
+                            <p class="text-accent mb-10">Estamos a tu disposición para atender tus solicitudes comerciales y brindar la información que necesites.</p>
+                            
+                            <div class="space-y-6">
+                                <!-- Phones -->
+                                <div class="flex items-start">
+                                    <div class="flex-shrink-0 mt-1 mr-4">
+                                        <div class="w-10 h-10 rounded-full bg-secondary flex items-center justify-center">
+                                            <i class="fas fa-phone-alt text-white"></i>
+                                        </div>
+                                    </div>
+                                    <div>
+                                        <h4 class="text-lg font-semibold">Líneas de Atención</h4>
+                                        <p class="text-gray-300">Llamadas: <a href="tel:+573502333316" class="hover:text-white transition">+57 350 233 3316</a></p>
+                                        <p class="text-gray-300">WhatsApp: <a href="https://wa.me/573057604704" target="_blank" class="hover:text-white transition"><i class="fab fa-whatsapp mr-1"></i> +57 305 760 4704</a></p>
+                                    </div>
+                                </div>
+                                
+                                <!-- Email -->
+                                <div class="flex items-start">
+                                    <div class="flex-shrink-0 mt-1 mr-4">
+                                        <div class="w-10 h-10 rounded-full bg-secondary flex items-center justify-center">
+                                            <i class="fas fa-envelope text-white"></i>
+                                        </div>
+                                    </div>
+                                    <div>
+                                        <h4 class="text-lg font-semibold">Correo Electrónico</h4>
+                                        <p class="text-gray-300"><a href="mailto:internationalxmy1@gmail.com" class="hover:text-white transition">internationalxmy1@gmail.com</a></p>
+                                    </div>
+                                </div>
+
+                                <!-- Address -->
+                                <div class="flex items-start">
+                                    <div class="flex-shrink-0 mt-1 mr-4">
+                                        <div class="w-10 h-10 rounded-full bg-secondary flex items-center justify-center">
+                                            <i class="fas fa-map-marker-alt text-white"></i>
+                                        </div>
+                                    </div>
+                                    <div>
+                                        <h4 class="text-lg font-semibold">Ubicación</h4>
+                                        <p class="text-gray-300">SANTA MARTA, MAGDALENA</p>
+                                        <p class="text-gray-300">CALLE 15 6 48 EDF DON PEDRO OF 301</p>
+                                        <a href="https://maps.google.com/?q=CALLE+15+6+48+EDF+DON+PEDRO+SANTA+MARTA+MAGDALENA" target="_blank" class="inline-flex items-center mt-2 text-sm text-secondary hover:text-white transition font-medium">
+                                            Cómo llegar / Ver Mapa <i class="fas fa-external-link-alt ml-1 text-xs"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Company Legal Info Box -->
+                        <div class="bg-gray-50 p-10 md:p-16 flex flex-col justify-center border-l-4 border-secondary">
+                            <h3 class="text-2xl font-bold text-primary mb-6 border-b pb-4">Información Corporativa</h3>
+                            
+                            <dl class="space-y-4">
+                                <div>
+                                    <dt class="text-xs font-semibold text-gray-500 uppercase tracking-wider">Razón Social</dt>
+                                    <dd class="text-lg font-medium text-gray-900">Xmy International S.A.S</dd>
+                                </div>
+                                <div class="grid grid-cols-2 gap-4">
+                                    <div>
+                                        <dt class="text-xs font-semibold text-gray-500 uppercase tracking-wider">NIT</dt>
+                                        <dd class="text-base text-gray-800 font-mono">9011695661</dd>
+                                    </div>
+                                    <div>
+                                        <dt class="text-xs font-semibold text-gray-500 uppercase tracking-wider">Forma Jurídica</dt>
+                                        <dd class="text-base text-gray-800">Sociedad por Acciones Simplificada</dd>
+                                    </div>
+                                </div>
+                                <div>
+                                    <dt class="text-xs font-semibold text-gray-500 uppercase tracking-wider">Actividad Principal</dt>
+                                    <dd class="text-base text-gray-800">Comercio al por mayor no especializado</dd>
+                                </div>
+                            </dl>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 pt-12 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0 bg-white p-2 rounded-lg">
+                    <img src="ChatGPT Image 16 ago 2026, 07_14_05 p.m._2.png" alt="Xmy International Logo" class="h-10 w-auto">
+                </div>
+                <div class="text-gray-400 text-sm text-center md:text-right">
+                    <p>&copy; <span id="current-year"></span> Xmy International S.A.S. Todos los derechos reservados.</p>
+                    <p class="mt-1 text-xs">Santa Marta, Colombia.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript for Mobile Menu and dynamic year -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Set current year in footer
+            document.getElementById('current-year').textContent = new Date().getFullYear();
+
+            // Mobile Menu Toggle
+            const btn = document.getElementById('mobile-menu-button');
+            const menu = document.getElementById('mobile-menu');
+            const icon = btn.querySelector('i');
+
+            btn.addEventListener('click', () => {
+                menu.classList.toggle('hidden');
+                if (menu.classList.contains('hidden')) {
+                    icon.classList.remove('fa-times');
+                    icon.classList.add('fa-bars');
+                } else {
+                    icon.classList.remove('fa-bars');
+                    icon.classList.add('fa-times');
+                }
+            });
+
+            // Close mobile menu when a link is clicked
+            const mobileLinks = menu.querySelectorAll('a');
+            mobileLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    menu.classList.add('hidden');
+                    icon.classList.remove('fa-times');
+                    icon.classList.add('fa-bars');
+                });
+            });
+        });
+    </script>
+</body>
+</html>
